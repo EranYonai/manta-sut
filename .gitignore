@@ -1,10 +1,11 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
-dist/
 build/
 .venv/
 uv.lock
 *.json
 !**/fixtures/**/*.json
 .DS_Store
+# Rust build artifacts (keep dist/ binaries)
+target/
